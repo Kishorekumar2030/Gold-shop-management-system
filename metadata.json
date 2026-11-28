@@ -1,0 +1,6 @@
+{
+  "name": "AurumLedger — Gold & Customer Ledger",
+  "description": "Secure private gold and customer ledger management system with CNIC search, weight tracking in grams and tola, and Supabase authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
